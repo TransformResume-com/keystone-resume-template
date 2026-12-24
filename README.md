@@ -10,6 +10,14 @@
 
 A clean A4 resume for MBA graduates and managers in operations, supply chain, logistics and general management. Section headings are maroon capitals over a thin rule, education sits in a light table with horizontal rules only, and each role shows the organisation in bold with dates on the right. Single column, round bullets, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A clean A4 resume for MBA graduates and managers in operations, supply chain, logistics and general management.
+
+## Keywords
+
+Keystone resume template, Keystone resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
